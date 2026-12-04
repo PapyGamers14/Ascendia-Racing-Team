@@ -18,6 +18,12 @@ import vlnBertschy from '../assets/resultats/vln-bertschy.png';
 import vlnLambrecq from '../assets/resultats/vln-lambrecq.png';
 import bahrainEclipse from '../assets/resultats/bahrain-eclipse.png';
 import bahrainAcademy3 from '../assets/resultats/bahrain-academy-3.png';
+import porsche992Blaze from '../assets/resultats/porsche-992-blaze.png';
+import porsche992Astra from '../assets/resultats/porsche-992-astra.png';
+import porsche992Dark from '../assets/resultats/porsche-992-dark.png';
+import porsche992Comete from '../assets/resultats/porsche-992-comete.png';
+import monzaNebula2026 from '../assets/resultats/monza-nebula-2026.png';
+import monzaAcademy12026 from '../assets/resultats/monza-academy-1-2026.png';
 
 // Résultats de la team, regroupés par course (de la plus récente à la plus ancienne).
 // La page Résultats affiche les 3 dernières courses ; les entrées plus anciennes restent
@@ -50,6 +56,28 @@ export interface Course {
 }
 
 export const courses: Course[] = [
+  {
+    nom: '992 Endurance Cup', serie: 'iRacing', debut: '2026-11-27', fin: '2026-11-29', circuit: 'À confirmer',
+    equipages: [
+      { equipe: 'Dark', position: 4, split: '5/5', voiture: 'Porsche 911 GT3 Cup (992)', categorie: 'Porsche Cup', affiche: porsche992Dark,
+        pilotes: [{ nom: 'Damien Wuilmus', pays: 'BE' }, { nom: 'Grégory Havaux', pays: 'BE' }] },
+      { equipe: 'Astra', position: 11, split: '3/5', voiture: 'Porsche 911 GT3 Cup (992)', categorie: 'Porsche Cup', affiche: porsche992Astra,
+        pilotes: [{ nom: 'Eddy Velez', pays: 'FR' }, { nom: 'Christophe Vannobel', pays: 'FR' }] },
+      { equipe: 'Comète', position: 11, split: '4/5', voiture: 'Porsche 911 GT3 Cup (992)', categorie: 'Porsche Cup', affiche: porsche992Comete,
+        pilotes: [{ nom: 'François Lambrecq', pays: 'FR' }, { nom: 'Alain Bertschy', pays: 'CH' }] },
+      { equipe: 'Blaze', position: 17, split: '4/5', voiture: 'Porsche 911 GT3 Cup (992)', categorie: 'Porsche Cup', affiche: porsche992Blaze,
+        pilotes: [{ nom: 'François Baligant', pays: 'BE' }, { nom: 'Bruno Marchica', pays: 'BE' }] },
+    ],
+  },
+  {
+    nom: '6 Heures de Monza', jeu: 'LMU', serie: 'Le Mans Ultimate', debut: '2026-11-21', fin: '2026-11-22', circuit: 'Autodromo Nazionale Monza',
+    equipages: [
+      { equipe: 'Nebula', position: 10, split: '1/10', voiture: 'Hypercar', categorie: 'Hypercar', affiche: monzaNebula2026,
+        pilotes: [{ nom: 'Dérick Lapin', pays: 'FR' }] },
+      { equipe: 'Academy 1', position: 13, split: '7/23', voiture: 'Lexus RC F GT3', categorie: 'LMGT3', affiche: monzaAcademy12026,
+        pilotes: [{ nom: 'Kévin Souyri', pays: 'FR' }, { nom: 'Eric Legrand', pays: 'FR' }] },
+    ],
+  },
   {
     nom: '8 Heures de Bahreïn', jeu: 'LMU', serie: 'Le Mans Ultimate', debut: '2026-11-14', fin: '2026-11-14', circuit: 'Bahrain International Circuit',
     equipages: [

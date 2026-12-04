@@ -1,7 +1,7 @@
 ﻿import type { ImageMetadata } from 'astro';
 import type { Pays } from './pays';
 
-// Membres de la team (source : tableau site-pilote.xlsx, mis à jour le 25/09/2026).
+// Pilotes compétition et Academy (source : pilote_site.xlsx, mis à jour le 04/12/2026).
 // Pour ajouter quelqu'un : ajoute une ligne dans son groupe (avec son `pays`).
 //
 // PORTRAITS — entièrement automatiques :
@@ -64,7 +64,7 @@ const pilotes = (groupe: Groupe, role: string, liste: [string, string, Pays, str
 const tous: Membre[] = [
   // ---------- Fondateurs ----------
   { prenom: 'Damien', nom: 'Wuilmus', groupe: 'fondateur', role: "Fondateur de l'Ascendia", pilote: true, jeux: ir, pays: 'BE' },
-  { prenom: 'Antoine', nom: 'Barbosa', groupe: 'fondateur', role: 'Co-fondateur', pilote: true, jeux: ir, pays: 'FR' },
+  { prenom: 'Antoine', nom: 'Barbosa', groupe: 'fondateur', role: 'Co-fondateur', pilote: true, jeux: irLmu, pays: 'FR' },
 
   // ---------- Administrateurs ----------
   { prenom: 'François', nom: 'Baligant', groupe: 'admin', role: "Administrateur de l'association", pilote: true, jeux: ir, pays: 'BE' },
@@ -78,35 +78,34 @@ const tous: Membre[] = [
 
   // ---------- Pilotes compétition ----------
   ...pilotes('competition', 'Pilote', [
-    ['Jérôme', 'Zaracki', 'FR'], ['Christopher', 'Salingros', 'BE'], ['Christophe', 'Vannobel', 'FR'],
-    ['François', 'Lambrecq', 'FR'], ['Alain', 'Berstchy', 'CH'], ['Thomas', 'Doyen', 'BE'],
-    ['Kevin', 'Aernoudt', 'BE'], ['Yohan', 'Van den Bosch', 'BE', irLmu], ['Matthieu', 'Desirant', 'BE'],
-    ['Ulrich', 'Jacoby', 'BE'], ['Julien', 'Araujo Costa', 'BE'], ['Otch', 'Massari', 'MA'],
-    ['Nicolas', 'Rumen', 'FR'], ['Felipe', 'Allongue', 'BE'], ['Kevin', 'Castiau', 'BE'],
-    ['Eddy', 'Velez', 'FR'], ['Gabriel', 'Moya Defargues', 'FR'], ['Julien', 'Castro', 'FR'],
+    ['Jérôme', 'Zaracki', 'FR'], ['Christophe', 'Vannobel', 'FR'],
+    ['François', 'Lambrecq', 'FR'], ['Alain', 'Bertschy', 'CH'], ['Thomas', 'Doyen', 'BE'],
+    ['Kevin', 'Aernoudt', 'BE'], ['Ulrich', 'Jacoby', 'BE'], ['Julien', 'Araujo Costa', 'BE'],
+    ['Otch', 'Massari', 'MA'], ['Nicolas', 'Rumen', 'FR'], ['Felipe', 'Allongue', 'BE'],
+    ['Eddy', 'Velez', 'FR'], ['Khalis', 'Laieb', 'FR'], ['Julien', 'Castro', 'FR'],
     ['Jules', 'Castro', 'FR'], ['Louan', 'Boishardy', 'FR'],
-    ['Nicolas', 'Rigobert', 'FR', lmu], ['Mickael', 'Nakazuma', 'BE', lmu],
-    ['Pierre', 'Matzinger', 'FR', lmu], ['Florent', 'Montador', 'FR', lmu],
+    ['Dérick', 'Lapin', 'FR', lmu], ['Nicolas', 'Barnier', 'FR', lmu],
+    ['Mickael', 'Nakazuma', 'BE', lmu], ['Pierre', 'Matzinger', 'FR', lmu],
+    ['Yohan', 'Van den Bosch', 'BE', irLmu],
   ]),
 
   // ---------- Pilotes Academy ----------
   ...pilotes('academie', 'Pilote Academy', [
     ['Nolhan', 'Verhaegen', 'BE'], ['Cyril', 'Bonnemain', 'FR'], ['Damien', 'Rivet', 'FR'],
-    ['François', 'Mahé', 'FR'], ['Evan', 'Mainguy', 'FR'], ['Théo', 'Nardini', 'FR', irLmu],
-    ['Dror', 'Eini', 'IL'], ['Lukas', 'Da Rocha', 'FR'], ['Alexandre', 'Davin', 'BE'],
-    ['Clément-Jérémy', 'Caroujel', 'FR'], ['William', 'Lejuste', 'BE'], ['Evan', 'Bazin', 'FR'],
-    ['Arthur', 'Capelle', 'FR'], ['Adrien', 'Boccadoro', 'FR'], ['Jimmy', 'Janicot', 'FR'],
-    ['Rudy', 'Pereira', 'FR'], ['Joseph', 'Assez', 'BE', irLmu], ['Cédric', 'Baligant', 'BE'],
-    ['Michael', 'Wieczorek', 'FR'], ['Bruno', 'Marchica', 'BE'],
-    ['Grégory', 'Havaux', 'BE'], ['Vincent', 'Coomans', 'BE'], ['Fabrice', 'Laurent', 'BE'],
-    ['Davy', 'Retfirg', 'FR', lmu], ['Ulrich', 'Betemps', 'FR', lmu], ['Matys', 'Dumange', 'FR', lmu],
-    ['Vivien', 'Pochon', 'FR', lmu], ['Sébastien', 'Bonnier', 'FR', lmu], ['Geoffrey', 'Lacroix', 'BE', lmu],
-    ['Tom', 'Remeuf', 'FR', lmu], ['Xavier', 'Kulej', 'FR', lmu], ['Kevin', 'Souyri', 'FR', lmu],
-    ['Pierre', 'Le Marchand', 'FR', lmu],
+    ['François', 'Mahé', 'FR'], ['Lukas', 'Da Rocha', 'FR'], ['Evan', 'Bazin', 'FR'],
+    ['Adrien', 'Boccadoro', 'FR'], ['Cédric', 'Baligant', 'BE'], ['Grégory', 'Havaux', 'BE'],
+    ['Vincent', 'Coomans', 'BE'], ['Bruno', 'Marchica', 'BE'], ['Fabrice', 'Laurent', 'BE'],
+    ['Frédéric', 'Cantore', 'FR'],
+    ['Benjamin', 'Thenault', 'FR', lmu], ['Davy', 'Retfirg', 'FR', lmu],
+    ['Matys', 'Dumange', 'FR', lmu], ['Vivien', 'Pochon', 'FR', lmu],
+    ['Sébastien', 'Bonnier', 'FR', lmu], ['Kevin', 'Souyri', 'FR', lmu],
+    ['Alexandre', 'Dujacquier', 'BE', lmu],
+    ['Kevin', 'Hervieu', 'FR', irLmu], ['Joseph', 'Assez', 'BE', irLmu],
+    ['Yohan', 'Lesire', 'BE', irLmu],
   ]),
 
   // ---------- Pilotes du club ----------
-  // (vide : le tableau du 25/09/2026 classe tout le monde en compétition ou Academy ;
+  // (vide : le tableau du 04/12/2026 classe tout le monde en compétition ou Academy ;
   //  la section réapparaît dès qu'on ajoute quelqu'un ici)
   ...pilotes('club', 'Pilote', []),
 ];
