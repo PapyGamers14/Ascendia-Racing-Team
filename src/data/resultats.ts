@@ -18,6 +18,8 @@ import vlnBertschy from '../assets/resultats/vln-bertschy.png';
 import vlnLambrecq from '../assets/resultats/vln-lambrecq.png';
 import bahrainEclipse from '../assets/resultats/bahrain-eclipse.png';
 import bahrainAcademy3 from '../assets/resultats/bahrain-academy-3.png';
+import bahrainAcademy1 from '../assets/resultats/bahrain-academy-1.png';
+import bahrainNebula from '../assets/resultats/bahrain-nebula.png';
 import porsche992Blaze from '../assets/resultats/porsche-992-blaze.png';
 import porsche992Astra from '../assets/resultats/porsche-992-astra.png';
 import porsche992Dark from '../assets/resultats/porsche-992-dark.png';
@@ -83,6 +85,10 @@ export const courses: Course[] = [
     equipages: [
       { equipe: 'Academy 3', position: 1, split: '3/9', voiture: 'Hypercar', categorie: 'Hypercar', affiche: bahrainAcademy3,
         pilotes: [{ nom: 'Antoine Barbosa', pays: 'FR' }] },
+      { equipe: 'Academy 1', position: 6, split: '3/9', voiture: 'Ford Mustang GT3', categorie: 'LMGT3', affiche: bahrainAcademy1,
+        pilotes: [{ nom: 'Kévin Souyri', pays: 'FR' }, { nom: 'Vivien Pochon', pays: 'FR' }] },
+      { equipe: 'Nebula', position: 8, split: '1/9', voiture: 'BMW M Hybrid V8', categorie: 'Hypercar', affiche: bahrainNebula,
+        pilotes: [{ nom: 'Dérick Lapin', pays: 'FR' }, { nom: 'Nicolas Barnier', pays: 'FR' }] },
       { equipe: 'Eclipse', position: 14, split: '4/9', voiture: 'Mercedes-AMG GT3', categorie: 'LMGT3', affiche: bahrainEclipse,
         pilotes: [{ nom: 'Eric Legrand', pays: 'FR' }, { nom: 'Mickael Nakazuma', pays: 'BE' }] },
     ],
