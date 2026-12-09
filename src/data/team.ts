@@ -57,8 +57,8 @@ const ir = ['iRacing'];
 const lmu = ['LMU'];
 const irLmu = ['iRacing', 'LMU'];
 
-// raccourci pour les pilotes sans rôle particulier : [prénom, nom, pays, jeux (iRacing par défaut)]
-const pilotes = (groupe: Groupe, role: string, liste: [string, string, Pays, string[]?][]): Membre[] =>
+// raccourci pour les pilotes sans rôle particulier : [prénom, nom, pays facultatif, jeux (iRacing par défaut)]
+const pilotes = (groupe: Groupe, role: string, liste: [string, string, Pays?, string[]?][]): Membre[] =>
   liste.map(([prenom, nom, pays, jeux = ir]) => ({ prenom, nom, pays, groupe, role, jeux }));
 
 const tous: Membre[] = [
@@ -96,10 +96,11 @@ const tous: Membre[] = [
     ['Adrien', 'Boccadoro', 'FR'], ['Cédric', 'Baligant', 'BE'], ['Grégory', 'Havaux', 'BE'],
     ['Vincent', 'Coomans', 'BE'], ['Bruno', 'Marchica', 'BE'], ['Fabrice', 'Laurent', 'BE'],
     ['Frédéric', 'Cantore', 'FR'], ['Thomas', 'Doyen', 'BE'], ['Tom', 'Valladou', 'FR'],
+    ['Alexis', 'Bontemps'],
     ['Benjamin', 'Thenault', 'FR', lmu], ['Davy', 'Retfirg', 'FR', lmu],
     ['Matys', 'Dumange', 'FR', lmu], ['Vivien', 'Pochon', 'FR', lmu],
     ['Sébastien', 'Bonnier', 'FR', lmu], ['Kevin', 'Souyri', 'FR', lmu],
-    ['Alexandre', 'Dujacquier', 'BE', lmu],
+    ['Alexandre', 'Dujacquier', 'BE', lmu], ['Louis', 'Thomé', undefined, lmu],
     ['Kevin', 'Hervieu', 'FR', irLmu], ['Joseph', 'Assez', 'BE', irLmu],
     ['Yohan', 'Lesire', 'BE', irLmu],
   ]),
