@@ -79,7 +79,7 @@ const tous: Membre[] = [
   // ---------- Pilotes compétition ----------
   ...pilotes('competition', 'Pilote', [
     ['Jérôme', 'Zaracki', 'FR'], ['Christophe', 'Vannobel', 'FR'],
-    ['François', 'Lambrecq', 'FR'], ['Alain', 'Bertschy', 'CH'], ['Thomas', 'Doyen', 'BE'],
+    ['François', 'Lambrecq', 'FR'], ['Alain', 'Bertschy', 'CH'],
     ['Kevin', 'Aernoudt', 'BE'], ['Ulrich', 'Jacoby', 'BE'], ['Julien', 'Araujo Costa', 'BE'],
     ['Otch', 'Massari', 'MA'], ['Nicolas', 'Rumen', 'FR'], ['Felipe', 'Allongue', 'BE'],
     ['Eddy', 'Velez', 'FR'], ['Khalis', 'Laieb', 'FR'], ['Julien', 'Castro', 'FR'],
@@ -95,7 +95,7 @@ const tous: Membre[] = [
     ['François', 'Mahé', 'FR'], ['Lukas', 'Da Rocha', 'FR'], ['Evan', 'Bazin', 'FR'],
     ['Adrien', 'Boccadoro', 'FR'], ['Cédric', 'Baligant', 'BE'], ['Grégory', 'Havaux', 'BE'],
     ['Vincent', 'Coomans', 'BE'], ['Bruno', 'Marchica', 'BE'], ['Fabrice', 'Laurent', 'BE'],
-    ['Frédéric', 'Cantore', 'FR'],
+    ['Frédéric', 'Cantore', 'FR'], ['Thomas', 'Doyen', 'BE'], ['Tom', 'Valladou', 'FR'],
     ['Benjamin', 'Thenault', 'FR', lmu], ['Davy', 'Retfirg', 'FR', lmu],
     ['Matys', 'Dumange', 'FR', lmu], ['Vivien', 'Pochon', 'FR', lmu],
     ['Sébastien', 'Bonnier', 'FR', lmu], ['Kevin', 'Souyri', 'FR', lmu],

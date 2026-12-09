@@ -26,6 +26,11 @@ import porsche992Dark from '../assets/resultats/porsche-992-dark.png';
 import porsche992Comete from '../assets/resultats/porsche-992-comete.png';
 import monzaNebula2026 from '../assets/resultats/monza-nebula-2026.png';
 import monzaAcademy12026 from '../assets/resultats/monza-academy-1-2026.png';
+import silverstonePochonBonnier from '../assets/resultats/silverstone-2026-pochon-bonnier.png';
+import silverstoneBarbosaMatzinger from '../assets/resultats/silverstone-2026-barbosa-matzinger.png';
+import silverstoneNakazumaVandenbosch from '../assets/resultats/silverstone-2026-nakazuma-vandenbosch.png';
+import silverstoneLegrandDumange from '../assets/resultats/silverstone-2026-legrand-dumange.png';
+import silverstoneLapinBarnier from '../assets/resultats/silverstone-2026-lapin-barnier.png';
 
 // Résultats de la team, regroupés par course (de la plus récente à la plus ancienne).
 // La page Résultats affiche les 3 dernières courses ; les entrées plus anciennes restent
@@ -58,6 +63,21 @@ export interface Course {
 }
 
 export const courses: Course[] = [
+  {
+    nom: '6 Heures de Silverstone', jeu: 'LMU', serie: 'Le Mans Ultimate', debut: '2026-12-05', fin: '2026-12-05', circuit: 'Silverstone Circuit',
+    equipages: [
+      { position: 4, split: '4/10', voiture: 'BMW M4 GT3', categorie: 'LMGT3', affiche: silverstonePochonBonnier,
+        pilotes: [{ nom: 'Vivien Pochon', pays: 'FR' }, { nom: 'Sébastien Bonnier', pays: 'FR' }] },
+      { position: 5, split: '1/4', voiture: 'BMW M Hybrid V8', categorie: 'Hypercar', affiche: silverstoneBarbosaMatzinger,
+        pilotes: [{ nom: 'Antoine Barbosa', pays: 'FR' }, { nom: 'Pierre Matzinger', pays: 'FR' }] },
+      { position: 7, split: '6/13', voiture: 'Peugeot 9X8', categorie: 'Hypercar', affiche: silverstoneNakazumaVandenbosch,
+        pilotes: [{ nom: 'Mickael Nakazuma', pays: 'BE' }, { nom: 'Yohan Van den Bosch', pays: 'BE' }] },
+      { position: 15, split: '6/13', voiture: 'Ford Mustang GT3', categorie: 'LMGT3', affiche: silverstoneLegrandDumange,
+        pilotes: [{ nom: 'Eric Legrand', pays: 'FR' }, { nom: 'Matys Dumange', pays: 'FR' }] },
+      { position: 18, split: '1/11', voiture: 'BMW M4 GT3', categorie: 'LMGT3', affiche: silverstoneLapinBarnier,
+        pilotes: [{ nom: 'Dérick Lapin', pays: 'FR' }, { nom: 'Nicolas Barnier', pays: 'FR' }] },
+    ],
+  },
   {
     nom: '992 Endurance Cup', serie: 'iRacing', debut: '2026-11-27', fin: '2026-11-29', circuit: 'À confirmer',
     equipages: [
