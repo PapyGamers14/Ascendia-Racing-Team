@@ -101,6 +101,7 @@ const tous: Membre[] = [
     ['Matys', 'Dumange', 'FR', lmu], ['Vivien', 'Pochon', 'FR', lmu],
     ['Sébastien', 'Bonnier', 'FR', lmu], ['Kevin', 'Souyri', 'FR', lmu],
     ['Alexandre', 'Dujacquier', 'BE', lmu], ['Louis', 'Thomé', 'BE', lmu],
+    ['Valentin', 'Burzynski', 'FR', lmu],
     ['Kevin', 'Hervieu', 'FR', irLmu], ['Joseph', 'Assez', 'BE', irLmu],
     ['Yohan', 'Lesire', 'BE', irLmu],
   ]),
