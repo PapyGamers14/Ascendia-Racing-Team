@@ -90,6 +90,7 @@ export const evenementsLmu: EvenementLmu[] = [
   { semaine: '2026-11-09', nom: '8 Hours of Bahrain', circuit: 'Bahrain International Circuit', classes: 'Hypercar, LMGT3', ascendia: '2026-11-14' },
   { semaine: '2026-11-16', nom: '6 Hours of Monza', circuit: 'Autodromo Nazionale Monza', classes: 'Hypercar, LMGT3', ascendia: '2026-11-21', finAscendia: '2026-11-22' },
   { semaine: '2026-12-01', nom: '6 Hours of Silverstone', circuit: 'Silverstone', classes: 'Hypercar, LMGT3', ascendia: '2026-12-05' },
+  { semaine: '2026-12-14', nom: '6 Hours of Watkins Glen', circuit: 'Watkins Glen International', classes: 'Hypercar, LMGT3', ascendia: '2026-12-19' },
 ];
 
 /** dernier jour de la semaine de course (lundi + 6 jours) */
