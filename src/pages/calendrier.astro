@@ -5,16 +5,12 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import LogoJeu from '../components/LogoJeu.astro';
 import { evenements, evenementsLmu, finDeSemaine, libelleType, plage, moisLong } from '../data/courses';
-import affichePLM from '../assets/affiche-petit-le-mans.webp';
-import afficheIndy from '../assets/affiche-8h-indianapolis.webp';
-import afficheHomestead from '../assets/affiche-homestead.webp';
+import afficheIracing2027 from '../assets/calendrier-iracing-2027.png';
 import afficheFuji from '../assets/affiche-lmu-fuji.webp';
 import afficheRoadAtlanta from '../assets/affiche-lmu-road-atlanta.webp';
 import afficheLeMans from '../assets/affiche-lmu-le-mans.webp';
-import afficheVln from '../assets/affiche-4h-vln.png';
 import afficheBahrain from '../assets/affiche-lmu-bahrain.png';
 import afficheMonza from '../assets/affiche-lmu-monza.png';
-import affiche992 from '../assets/affiche-iracing-992-endurance-cup.png';
 import afficheSilverstone from '../assets/affiche-lmu-silverstone.png';
 import afficheWatkinsGlen from '../assets/affiche-lmu-watkins-glen.png';
 import fondMustang from '../assets/mustang-gt3-fond.webp';
@@ -26,13 +22,7 @@ import fondDuo from '../assets/duo-cadillac-valkyrie.webp';
 const fondsTableau = [fondMustang, fondLumieres, fondTrio, fondDuo];
 
 // Affiches des courses où Ascendia est engagée (clé = nom de l'événement)
-const affiches: Record<string, ImageMetadata> = {
-  'Petit Le Mans': affichePLM,
-  '8 Hours of Indianapolis': afficheIndy,
-  'Homestead Championship': afficheHomestead,
-  '4H de la VLN': afficheVln,
-  '992 Endurance Cup': affiche992,
-};
+const affiches: Record<string, ImageMetadata> = {};
 
 // Un seul bloc mis en avant par jeu : la dernière course où Ascendia est engagée (la plus récente
 // dans le calendrier). Ajouter une nouvelle course engagée REMPLACE donc le bloc précédent.
@@ -65,13 +55,13 @@ const semaineDu = (iso: string) =>
   new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }).replace('.', '');
 const twitch = 'https://www.twitch.tv/ascendiatv';
 ---
-<Base title="Calendrier" description="Calendrier 2026 de l'Ascendia Racing Team : iRacing Special Events (Daytona 24, Spa 24, Petit Le Mans…) et saison Le Mans Ultimate (Fuji, Road Atlanta, 24 Heures du Mans…).">
+<Base title="Calendrier" description="Calendrier iRacing 2027 de l'Ascendia Racing Team : Daytona 24, Spa 24, Petit Le Mans et les autres Special Events. Calendrier Le Mans Ultimate 2026.">
   <PageHero
     index="06"
-    kicker="iRacing & Le Mans Ultimate"
+    kicker="iRacing 2027 & Le Mans Ultimate 2026"
     titre="Calendrier "
-    accent="2026"
-    intro={`${evenements.length} Special Events iRacing, dont ${nbTeam} courses d'endurance en équipe, et ${lmu.length} manches sur Le Mans Ultimate. Voici où et quand retrouver Ascendia en piste.`}
+    accent="2027"
+    intro={`${evenements.length} Special Events iRacing en 2027, dont ${nbTeam} courses d'endurance en équipe. Retrouvez aussi le calendrier Le Mans Ultimate 2026.`}
   />
 
   <!-- raccourcis vers les deux calendriers -->
@@ -93,7 +83,7 @@ const twitch = 'https://www.twitch.tv/ascendiatv';
         <div class="poster reveal">
           <Image
             src={affiches[e.nom]}
-            alt={`Affiche Ascendia Racing — ${e.nom}, ${plage(e.debut, e.fin)} 2026`}
+            alt={`Affiche Ascendia Racing — ${e.nom}, ${plage(e.debut, e.fin)} ${e.debut.slice(0, 4)}`}
             widths={[480, 800, 1080]}
             sizes="(max-width: 860px) 100vw, 480px"
           />
@@ -102,7 +92,7 @@ const twitch = 'https://www.twitch.tv/ascendiatv';
       <div class="feature-body reveal" style="--d:.1s">
         <p class="statut mono" data-statut><i></i><span>Ascendia engagée</span></p>
         <h2 id={`t-${e.debut}`}>{e.nom}</h2>
-        <p class="feature-date">{plage(e.debut, e.fin)} 2026</p>
+        <p class="feature-date">{plage(e.debut, e.fin)} {e.debut.slice(0, 4)}</p>
         <dl class="spec">
           <div><dt>Circuit</dt><dd>{e.circuit}</dd></div>
           <div><dt>Catégories</dt><dd>{e.classes}</dd></div>
@@ -126,6 +116,11 @@ const twitch = 'https://www.twitch.tv/ascendiatv';
         <h2 id="t-saison">Calendrier <em>iRacing</em></h2>
       </div>
     </div>
+
+    <a class="iracing-affiche" href={afficheIracing2027.src} target="_blank" rel="noopener noreferrer" aria-label="Voir l'affiche complète des Special Events iRacing 2027">
+      <Image src={afficheIracing2027} alt="Affiche Ascendia Racing des Special Events iRacing 2027" widths={[280, 480]} sizes="(max-width: 600px) 55vw, 280px" loading="lazy" />
+      <span class="mono">Voir l'affiche 2027 ↗</span>
+    </a>
 
     <div class="controls">
       <div class="filters" role="group" aria-label="Filtrer par type d'événement">
@@ -371,6 +366,18 @@ const twitch = 'https://www.twitch.tv/ascendiatv';
   dd.acc { color: var(--accent); font-family: var(--font-mono); }
 
   /* ---------- SAISON COMPLÈTE ---------- */
+  .iracing-affiche {
+    display: inline-flex;
+    flex-direction: column;
+    width: min(280px, 55vw);
+    gap: 8px;
+    margin-bottom: 32px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .iracing-affiche :global(img) { width: 100%; height: auto; border: 1px solid var(--line); }
+  .iracing-affiche .mono { font-size: .68rem; letter-spacing: .08em; }
+  .iracing-affiche:hover .mono { text-decoration: underline; }
   /* tableau des événements : photo de la Mustang GT3 #64 en fond, assombrie pour la lisibilité */
   .tableau {
     position: relative;

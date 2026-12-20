@@ -31,6 +31,10 @@ import silverstoneBarbosaMatzinger from '../assets/resultats/silverstone-2026-ba
 import silverstoneNakazumaVandenbosch from '../assets/resultats/silverstone-2026-nakazuma-vandenbosch.png';
 import silverstoneLegrandDumange from '../assets/resultats/silverstone-2026-legrand-dumange.png';
 import silverstoneLapinBarnier from '../assets/resultats/silverstone-2026-lapin-barnier.png';
+import watkinsNebula from '../assets/resultats/watkins-glen-2026-nebula.png';
+import watkinsAcademy2 from '../assets/resultats/watkins-glen-2026-academy-2.png';
+import watkinsAcademy3 from '../assets/resultats/watkins-glen-2026-academy-3.png';
+import watkinsEclipse from '../assets/resultats/watkins-glen-2026-eclipse.png';
 
 // Résultats de la team, regroupés par course (de la plus récente à la plus ancienne).
 // La page Résultats affiche les 3 dernières courses ; les entrées plus anciennes restent
@@ -63,6 +67,19 @@ export interface Course {
 }
 
 export const courses: Course[] = [
+  {
+    nom: '6 Heures de Watkins Glen', jeu: 'LMU', serie: 'Le Mans Ultimate', debut: '2026-12-19', fin: '2026-12-19', circuit: 'Watkins Glen International',
+    equipages: [
+      { equipe: 'Eclipse', position: 2, split: '6/12', voiture: 'LMP2', categorie: 'LMP2', affiche: watkinsEclipse,
+        pilotes: [{ nom: 'Antoine Barbosa', pays: 'FR' }, { nom: 'Mickael Nakazuma', pays: 'BE' }] },
+      { equipe: 'Academy 3', position: 7, split: '8/12', voiture: 'Porsche 911 GT3 R (992)', categorie: 'LMGT3', affiche: watkinsAcademy3,
+        pilotes: [{ nom: 'Pierre Matzinger', pays: 'FR' }, { nom: 'Louis Thomé', pays: 'BE' }] },
+      { equipe: 'Academy 2', position: 12, split: '2/10', voiture: 'Porsche 911 GT3 R (992)', categorie: 'LMGT3', affiche: watkinsAcademy2,
+        pilotes: [{ nom: 'Vivien Pochon', pays: 'FR' }, { nom: 'Sébastien Bonnier', pays: 'FR' }] },
+      { equipe: 'Nebula', position: 'DNF', split: '1/10', voiture: 'LMP2', categorie: 'LMP2', affiche: watkinsNebula,
+        pilotes: [{ nom: 'Dérick Lapin', pays: 'FR' }, { nom: 'Nicolas Barnier', pays: 'FR' }] },
+    ],
+  },
   {
     nom: '6 Heures de Silverstone', jeu: 'LMU', serie: 'Le Mans Ultimate', debut: '2026-12-05', fin: '2026-12-05', circuit: 'Silverstone Circuit',
     equipages: [

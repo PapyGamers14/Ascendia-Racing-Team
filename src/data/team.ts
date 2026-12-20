@@ -96,7 +96,7 @@ const tous: Membre[] = [
     ['Adrien', 'Boccadoro', 'FR'], ['Cédric', 'Baligant', 'BE'], ['Grégory', 'Havaux', 'BE'],
     ['Vincent', 'Coomans', 'BE'], ['Bruno', 'Marchica', 'BE'], ['Fabrice', 'Laurent', 'BE'],
     ['Frédéric', 'Cantore', 'FR'], ['Thomas', 'Doyen', 'BE'], ['Tom', 'Valladou', 'FR'],
-    ['Alexis', 'Bontemps', 'FR'],
+    ['Alexis', 'Bontemps', 'FR'], ['Nathan', 'Bertrand', 'BE'],
     ['Benjamin', 'Thenault', 'FR', lmu], ['Davy', 'Retfirg', 'FR', lmu],
     ['Mickael', 'Nakazuma', 'BE', lmu], ['Benjamin', 'Ferraz', 'FR', lmu],
     ['Matys', 'Dumange', 'FR', lmu], ['Vivien', 'Pochon', 'FR', lmu],
